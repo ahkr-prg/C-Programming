@@ -45,7 +45,7 @@ using namespace std;
 //     }
 
 
-//     void pattern(int n) {
+//     void pattern5(int n) {
 // for(int i=1;i<=n;i++){
 //   for(int  k=1;k<=n-i;k++)
 // {
@@ -59,7 +59,7 @@ using namespace std;
 // }
 // }
 
-//     void pattern(int n) {
+//     void pattern6(int n) {
 // for(int i=n;i>=1;i--){
 //    for(int  k=1;k<=n-i;k++)
 // {
@@ -74,7 +74,7 @@ using namespace std;
 // }
     
 
-//      void pattern(int n) {
+//      void pattern7(int n) {
 // for(int i=1;i<=n;i++){
 //   for(int  k=1;k<=n-i;k++)
 // {
@@ -100,7 +100,7 @@ using namespace std;
 // }
 
 
-// void pattern(int n) {
+// void pattern8(int n) {
 // for(int i=1;i<=2*n-1;i++){
 //   int stars=i;
 //   if(i>n){
@@ -115,7 +115,7 @@ using namespace std;
 // }
 
 
-// void pattern(int n) {
+// void pattern9(int n) {
 //   for(int i=1;i<=n;i++){
 //     for(int j=i;j>=1;j--){
 //       if(j%2==1){
