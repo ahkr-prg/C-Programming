@@ -129,9 +129,39 @@ using namespace std;
 //     }
 //   }
 
+ 
+// void pattern(int n) {
+//   for(int i=1;i<=n;i++){
+//     for(int j=1;j<=i;j++){
+//       cout<<j;
+//     }
+//     for(int k=2*n-i;k>i;k-=1){
+//       cout<<" ";
+//   }
+//   for(int l=i;l>=1;l--){
+//     cout<<l;
+//   }
+//   cout<<""<<endl;
+//   }
+//   }
+
+
+//      void pattern(int n) {
+//       int c=1;
+// for(int i=1;i<=n;i++){
+//     for(int j=1;j<=i;j++)
+// {
+// cout<<c;
+// c++;
+// }
+// cout<<""<<endl;
+// }
+//     }
+
     int main() {
       int n;
       cin >> n;
       pattern(n);
       return 0;
     }
+
