@@ -8,8 +8,19 @@ using namespace std;
 //   pair<int,int>arr[]={{1,2},{2,5},{5,1}};
 //   cout<<arr[1].second;
 // }
+void vetcors(){
+  vector<int>v;;
+  v.push_back(1);
+  // or  v.emplace_back(2);
+  vector<pair<int,int> >vec;
+  vec.push_back({1,2});
+ // or   vec.emplace_back(3,4);
+  cout<<vec[0].first<<" "<<vec[0].second<<endl;
+  
+}
 int main(){
-  pair1();
+ // pair1();
+  vetcors();
   return 0;
 }
 
