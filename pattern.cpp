@@ -211,6 +211,46 @@ using namespace std;
 //     }
 // }
 
+// void pattern(int n) {
+//     for (int i = 1; i <= n; i++) {
+//       char ch = ('A'+n-i);
+//         for (int j = 1; j <= i; j++) {
+//             cout << ch;
+//             ch++;
+//         }
+//         cout << endl;
+//     }
+//   }
+
+
+// void pattern(int n) {
+//     for (int i = 1; i <= 2*n; i++) {
+//          if(i<=n){
+//             for (int j = n;j>=i;j--) {
+//                 cout << "*";
+//             }
+//             for(int j=1;j<2*i-1;j++){
+//               cout<<" ";
+//             }
+//             for(int j=n;j>=i;j--){
+//               cout<<"*";
+//             }
+//           }
+//           else{
+//             for(int j=1;j<=i-n;j++){
+//               cout<<"*";
+//             }
+//             for(int j=3*n-i;j>i-n;j--){
+//               cout<<" ";
+//             }
+//             for(int k=1;k<=i-n;k++){
+//               cout<<"*";
+//             }
+//           }
+//         cout<<""<<endl;
+//     }
+//   }
+
 
 
 
