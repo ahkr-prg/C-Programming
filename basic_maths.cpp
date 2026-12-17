@@ -1,4 +1,6 @@
-#include <iostream>
+// #include <iostream>
+// using namespace std;
+  #include <bits/stdc++.h>
 using namespace std;
 
 // class basic_maths {
@@ -22,21 +24,102 @@ using namespace std;
 //   return 0;
 // }
 
-class basic_maths {
-public:
-    int countDigit(int n) {
-        int cnt=0;
-        while(n>0){
-            cnt++;
-            n=n/10;
-        }
-        return cnt;
-    }
-};
+// class basic_maths {
+// public:
+//     int countDigit(int n) {
+//         int cnt=0;
+//         while(n>0){
+//             cnt++;
+//             n=n/10;
+//         }
+//         return cnt;
+//     }
+// };
+// int main(){
+//     basic_maths s;
+//     int n;
+//     cin>>n;
+//     cout<<s.countDigit(n);
+//     return 0;
+// }
+
+// class basic_maths {
+// public:
+//     int Reverse(int n){
+//         int rev=0;
+//         while(n>0){
+//             rev=rev*10+n%10;
+//             n/=10;
+//         }
+//         return rev;
+//     }
+// };
+
+
+// class basic_maths {
+//     public:
+//     bool palindrome(int n){
+//         int rev=0;
+//         int dup=n;
+//         while(n>0){
+//             rev=rev*10+n%10;
+//             n/=10;
+//         }
+//        return  (dup==rev?true:false);
+//     }};
+
+
+// class basic_maths {
+// public:
+//     int factorial(int n) {
+//         int fact=1;
+//         for(int i=1;i<=n;i++){
+//             fact=fact*i;
+//         }
+//         return fact;
+//     }
+// };
+
+// class basic_maths {
+//     public:
+//     int largestDigit(int n){
+//         int largest=0;
+//         while(n>0){
+//             int digit=n%10;
+//             if(digit>largest){
+//                 largest=digit;
+//             }
+//             n/=10;
+//         }
+//         return largest;
+//     }
+// };
+
+// class basic_maths{
+//     public:
+//     bool isArmstrong(int n){
+//    int sum=0,dig=0;
+//         int dup=n;
+//         int temp=n;
+//         if(n<=0)
+//         return false;
+//         while(n>0){
+//             dig++;
+//             n/=10;
+//         }
+//         while(dup>0){
+//             sum += pow(n%10,dig);
+//             dup/=10;
+//         }
+//         if(sum == temp ) return true;
+//         else return false;
+//     }
+// };
+
 int main(){
     basic_maths s;
     int n;
     cin>>n;
-    cout<<s.countDigit(n);
+    cout<<boolalpha<<s.isArmstrong(n);
     return 0;
 }
