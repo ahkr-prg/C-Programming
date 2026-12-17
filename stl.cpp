@@ -67,12 +67,36 @@ using namespace std;
 // }
 
 
+// void insert_vector(){
+//   vector<int>v;
+//   v.push_back(1);
+//   v.emplace_back(2);
+//   v.push_back(3);
+//   v.emplace_back(4);
+//   v.push_back(5);
+//   for(vector<int>::iterator it=v.begin();it!=v.end();it++){
+//     cout<<*(it)<<" ";
+//   }
+//   cout<<endl;
+//   v.insert(v.begin()+2,100);
+//   for(auto i=v.begin();i!=v.end();i++){
+//     cout<<*(i)<<" ";
+//   }
+//   cout<<endl;
+//   v.insert(v.begin()+1,2,200);
+//   for(auto i=v.begin();i!=v.end();i++){
+//     cout<<*(i)<<" ";
+//   }
+// }
+
+
 
 int main(){
  // pair1();
  //vectors();
  // iterators();
- vectors();
+ //vectors();
+  insert_vector();
   return 0;
 }
 
