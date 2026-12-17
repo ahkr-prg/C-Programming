@@ -116,10 +116,45 @@ using namespace std;
 //     }
 // };
 
-// int main(){
-//     basic_maths s;
-//     int n;
-//     cin>>n;
-//     cout<<boolalpha<<s.isArmstrong(n);
-//     return 0;
+
+// // total time complexity=sum of all time complexitites.
+// void print_alldivisors(int n){
+// vector<int> ls;
+// // O(sqrt(n))
+//   for(int i=1;i<=sqrt(n);i++){
+//     if(n%i==0){
+//       ls.push_back(i);
+//       if(n/i !=i){
+//         ls.push_back(n/i);
+
+//       }
+//     }
+//   }
+//   //O(nlogn): n is the no of factors
+//   sort(ls.begin(),ls.end());
+//   // O(n)
+//   for(auto it:ls) cout<<it<<" ";
 // }
+
+
+// void prime_number(int n){
+//   int cnt=0;
+//   for(int i=1;i<=sqrt(n);i++){
+//     if(n%i==0){
+//       cnt++;
+//       if(n/i !=0){
+//         cnt++;
+//       }
+//     }
+//   }
+//   if(cnt==2)cout<<"prime";
+//   else cout<<"Not a prime no";
+//   }
+
+
+int main(){
+    int n;
+    cin>>n;
+    prime_number(n);
+    return 0;
+}
