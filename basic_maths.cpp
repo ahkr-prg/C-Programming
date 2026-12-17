@@ -116,10 +116,10 @@ using namespace std;
 //     }
 // };
 
-int main(){
-    basic_maths s;
-    int n;
-    cin>>n;
-    cout<<boolalpha<<s.isArmstrong(n);
-    return 0;
-}
+// int main(){
+//     basic_maths s;
+//     int n;
+//     cin>>n;
+//     cout<<boolalpha<<s.isArmstrong(n);
+//     return 0;
+// }
