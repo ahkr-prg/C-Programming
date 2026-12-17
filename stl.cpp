@@ -11,15 +11,16 @@ using namespace std;
 
 
 
-// void vetcors(){
+// void vectors(){
 //   vector<int>v;;
 //   v.push_back(1);
-//   // or  v.emplace_back(2);
+//  v.emplace_back(2);
+//  cout<<v[0]<<" "<<v[1]<<endl;
 //   vector<pair<int,int> >vec;
 //   vec.push_back({1,2});
-//  // or   vec.emplace_back(3,4);
+//   vec.emplace_back(3,4);
 //   cout<<vec[0].first<<" "<<vec[0].second<<endl;
-
+//   cout<<v.back();
 // }
 
 
@@ -44,10 +45,34 @@ using namespace std;
 //   cout << *(it3)<<endl;
 // }
 
+// void vectors(){
+// vector<int>v;
+// v.push_back(1);
+// v.emplace_back(2);
+// v.push_back(3);
+// v.emplace_back(4);
+// v.push_back(5);
+// for(vector<int>::iterator it=v.begin();it!=v.end();it++){
+//   cout<<*(it)<<" ";
+// }
+// cout<<endl;
+// for(auto i=v.begin();i!=v.end();i++){
+//   cout<<*(i)<<" ";
+// }
+// cout<<endl;
+// v.erase(v.begin()+2);
+// cout<<v[0]<<" "<<v[1]<<" "<<v[2]<<" "<<v[3]<<" "<<v[4]<<endl;
+// v.erase(v.begin()+1,v.begin()+3);
+// cout<<v[0]<<" "<<v[1]<<" "<<v[2]<<" "<<endl;
+// }
+
+
+
 int main(){
  // pair1();
- // vetcors();
-  iterators();
+ //vectors();
+ // iterators();
+ vectors();
   return 0;
 }
 
