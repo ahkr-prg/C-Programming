@@ -142,7 +142,7 @@ using namespace std;
 //   for(int i=1;i<=sqrt(n);i++){
 //     if(n%i==0){
 //       cnt++;
-//       if(n/i !=0){
+//       if(n/i !=i){
 //         cnt++;
 //       }
 //     }
@@ -150,11 +150,26 @@ using namespace std;
 //   if(cnt==2)cout<<"prime";
 //   else cout<<"Not a prime no";
 //   }
+ 
 
-
+// class basic_maths{
+//   public:
+//   void perfect_number(int n){
+//     int c=0;
+//     for(int i=1;i<n;i++){
+//       if(n%i==0){
+//         c+=i;
+//       }
+//     }
+//     if(c==n) cout<<"A perfect number";
+//     else cout<< "Not a perfect number";
+//   }
+// };
 int main(){
+ // basic_maths s;
     int n;
     cin>>n;
+    //s.perfect_number(n);
     prime_number(n);
     return 0;
 }
