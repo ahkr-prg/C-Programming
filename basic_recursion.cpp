@@ -68,9 +68,24 @@ using namespace std;
 //   int slast=print(n-2);
 //   return (last+slast);
 // }
-int main(){
-  int x;
-  cout<<"Write the no.";
-  cin>>x;
-  cout<<print(x);
-}
+
+
+// class Solution{	
+// 	public:
+// 		bool isSorted(vector<int> &nums){
+// 			for(int i=1;i<nums.size();i++){
+//         if(nums[i-1]>nums[i]){
+//           return false;
+//         }
+//       }
+// 		return true;
+//     }
+// };
+// int main(){
+//   Solution s;
+//  vector<int> nums(4);
+//  cout<<"Give 4 nos";
+//  cin>>nums[0]>>nums[1]>>nums[2]>>nums[3];
+// cout<<(s.isSorted(nums)?"true":"false")<<endl;
+// return 0;
+//  }
