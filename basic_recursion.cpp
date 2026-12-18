@@ -41,12 +41,18 @@ using namespace std;
 //   return  n*print(n-1);
 // }
 
-
-int main(){
-  int x[5];
-  cout<<"Write no of words.";
-  for(int i=0;i<=4;i++){
-  cin>>x[i];
+// palindrome
+bool print(int i, string &s){
+  if(i>=s.size()/2){
+    return true;
+  }
+  if(s[i]!=s[s.size()-i-1]){
+    return false;
+  }
+  print(i+1,s);
 }
-print(x[],4);
+int main(){
+  string s;
+  cin>>s;
+  cout<<boolalpha<<print(0,s);
 }
