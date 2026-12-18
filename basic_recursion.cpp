@@ -41,18 +41,36 @@ using namespace std;
 //   return  n*print(n-1);
 // }
 
-// palindrome
-bool print(int i, string &s){
-  if(i>=s.size()/2){
-    return true;
-  }
-  if(s[i]!=s[s.size()-i-1]){
-    return false;
-  }
-  print(i+1,s);
-}
+
+
+// // palindrome
+// bool print(int i, string &s){
+//   if(i>=s.size()/2){
+//     return true;
+//   }
+//   if(s[i]!=s[s.size()-i-1]){
+//     return false;
+//   }
+//   print(i+1,s);
+// }
+// int main(){
+//   string s;
+//   cin>>s;
+//   cout<<boolalpha<<print(0,s);
+// }
+
+// //fibonacci
+// int print(int n){
+//   if(n<=1){
+//     return n;
+//   }
+//   int last=print(n-1);
+//   int slast=print(n-2);
+//   return (last+slast);
+// }
 int main(){
-  string s;
-  cin>>s;
-  cout<<boolalpha<<print(0,s);
+  int x;
+  cout<<"Write the no.";
+  cin>>x;
+  cout<<print(x);
 }
