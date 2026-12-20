@@ -89,3 +89,19 @@ using namespace std;
 // cout<<(s.isSorted(nums)?"true":"false")<<endl;
 // return 0;
 //  }
+
+//check prime
+class Solution{	
+	public:
+  int c=0;int dup=num;
+		bool checkPrime(int &num){
+		    
+		}
+};
+int main(){
+  Solution s;
+  int num;
+  cout<<"Enter number";
+  cin>>num;
+  cout<<s.checkPrime(num)<<endl;
+}
